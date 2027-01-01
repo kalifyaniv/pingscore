@@ -1,0 +1,34 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#05070f;color:#fff;font-family:-apple-system,system-ui,sans-serif}
+button,input{font:inherit;color:inherit;border:0;background:none}
+button{cursor:pointer;touch-action:manipulation}
+#root{max-width:420px;height:100vh;height:100dvh;margin:0 auto;display:flex;flex-direction:column;background:radial-gradient(120% 70% at 80% 0%,#2a2f7a 0%,#0d1440 45%,#070a1f 100%)}
+.body{flex:1;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:10px;min-height:0}
+.title{font-size:30px;font-weight:800}
+.sub{font-size:12px;font-weight:700;color:#8f9bd0;letter-spacing:1px;text-transform:uppercase}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.between{justify-content:space-between;flex-wrap:nowrap}
+.card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:12px}
+.av{width:38px;height:38px;border-radius:50%;display:inline-grid;place-items:center;font-weight:800;flex:none}
+.c0{background:linear-gradient(135deg,#4cc9ff,#4361ee)}
+.c1{background:linear-gradient(135deg,#ffb703,#fb5607)}
+.slot{display:flex;align-items:center;gap:8px;padding:6px;border-radius:14px;border:2px solid transparent;font-weight:700;min-width:0;overflow:hidden}
+.slot.on{border-color:#4cc9ff}
+.chip{padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.1);font-weight:700}
+.add{flex:1;min-width:0;padding:10px 14px;border-radius:99px;border:2px dashed #6f7bb0}
+.seg{display:flex;background:rgba(255,255,255,.08);border-radius:14px;padding:4px}
+.seg>*{flex:1;min-width:0;text-align:center;padding:9px;border-radius:11px;font-weight:700}
+.seg .on{background:#fff;color:#0d1440}
+.cta{background:linear-gradient(90deg,#4cc9ff,#4361ee);border-radius:18px;padding:16px;font-weight:800;font-size:18px;flex:none}
+.ghost{background:rgba(255,255,255,.1);border-radius:16px;padding:13px;font-weight:700;flex:none}
+.grow{flex:1}
+.half{flex:1;border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;font-weight:700;font-size:20px;min-height:0}
+.half strong{font-size:min(120px,18vh);line-height:1.1}
+.serve{position:absolute;top:12px;right:14px;background:#fff;color:#111;border-radius:99px;padding:4px 10px;font-size:11px}
+.center{text-align:center}
+.score{font-size:22px;font-weight:800;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.tabs{display:flex;justify-content:space-around;padding:10px 0 calc(14px + env(safe-area-inset-bottom));background:rgba(0,0,0,.35)}
+.tabs button{font-size:11px;font-weight:600;color:#6f7bb0}
+.tabs b{display:block;font-size:22px}
+.tabs .on{color:#4cc9ff}
+small{color:#8f9bd0}
