@@ -32,3 +32,7 @@ button{cursor:pointer;touch-action:manipulation}
 .tabs b{display:block;font-size:22px}
 .tabs .on{color:#4cc9ff}
 small{color:#8f9bd0}
+.danger-text{color:#ff8fa3}
+.ghost:disabled{opacity:.4;cursor:default}
+.warning{display:flex;flex-direction:column;gap:12px;border-color:#ff4d6d}
+.danger{background:#d90429;border-radius:16px;padding:13px;font-weight:800}
